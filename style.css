@@ -1,0 +1,78 @@
+/* Centramos todo en la pantalla */
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background-color: #fff;
+}
+
+.container {
+    text-align: center;
+    width: 100%;
+    max-width: 584px;
+}
+
+.logo {
+    width: 272px;
+    margin-bottom: 30px;
+}
+
+/* Diseño inicial de la barra de búsqueda */
+.search-container {
+    display: flex;
+    align-items: center;
+    border: 1px solid #dfe1e5;
+    border-radius: 24px;
+    padding: 10px 20px;
+    margin-bottom: 30px;
+    transition: box-shadow 0.2s; /* Hace que la sombra aparezca suavemente */
+}
+
+/* MICROINTERACCIÓN 1: Sombra en la barra al pasar el mouse */
+.search-container:hover {
+    box-shadow: 0 1px 6px rgba(32,33,36,.28);
+    border-color: rgba(223,225,229,0);
+}
+
+.search-input {
+    flex-grow: 1;
+    border: none;
+    outline: none;
+    font-size: 16px;
+    padding: 0 10px;
+    /* MICROINTERACCIÓN 1: Puntero de texto ("I") */
+    cursor: text; 
+}
+
+.icon {
+    opacity: 0.5;
+}
+
+.buttons-container {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+}
+
+/* Diseño inicial de los botones */
+.search-btn {
+    background-color: #f8f9fa;
+    border: 1px solid #f8f9fa;
+    border-radius: 4px;
+    color: #3c4043;
+    font-size: 14px;
+    padding: 10px 16px;
+    transition: all 0.2s;
+}
+
+/* MICROINTERACCIÓN 2: Mano apuntando y borde al pasar el mouse */
+.search-btn:hover {
+    box-shadow: 0 1px 1px rgba(0,0,0,.1);
+    border: 1px solid #dadce0;
+    color: #202124;
+    /* MICROINTERACCIÓN 2: Puntero de manita */
+    cursor: pointer; 
+}
